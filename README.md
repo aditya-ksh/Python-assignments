@@ -10,7 +10,7 @@ This is a learning repository. It mixes my own practice with class exercises and
 |---|---|
 | [stock_price_change_prediction](stock_price_change_prediction.ipynb) | Predicts whether BlackBerry (BB) shares close up or down, using the previous day's prices and volume with a Random Forest classifier. Tests on the most recent 100 trading days and measures precision. |
 | [MLlib_pyspark_housing](MLlib_pyspark_housing.ipynb) | Predicts house prices with linear regression in Spark MLlib, including encoding categorical features and evaluating with R², MAE and MSE. |
-| [pyspark_flights_sql](pyspark_flights_sql.ipynb) | Answers the same questions about 2012 flight data in Spark SQL and the DataFrame API, then compares the execution plans. |
+| [pyspark_flights_sql](pyspark_flights_sql.ipynb) | Answers the same questions about 2012 flight data in Spark SQL and the DataFrame API, then compares the execution plans. Class notebook by Umair ul Hassan. |
 
 ## All notebooks
 
@@ -75,4 +75,15 @@ The stock notebooks download live data, so results will change over time.
 
 ## Credits
 
-`data_gov_ie`, `pyspark_setup` and `pyspark_etf_summary` are credited in the notebooks to Umair ul Hassan. Other notebooks also include or adapt class and tutorial examples.
+These class notebooks are by Umair ul Hassan. I ran them as part of the course:
+
+- `data_gov_ie`
+- `pyspark_setup`
+- `pyspark_etf_summary`
+- `pyspark_flights`
+- `pyspark_flights_sql`
+- `flights_expressions`
+
+`stock_price_change_prediction` is my adaptation of Dataquest's [stock price prediction tutorial](https://www.dataquest.io/blog/portfolio-project-predicting-stock-prices-using-pandas-and-scikit-learn/), using BlackBerry instead of Microsoft.
+
+I wrote the other notebooks for practice and class exercises.
