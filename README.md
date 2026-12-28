@@ -61,9 +61,8 @@ This is a learning repository. It mixes my own practice with class exercises and
    pip install notebook pandas numpy matplotlib seaborn scikit-learn yfinance requests findspark plotly pyarrow
    ```
 
-3. Check the data paths before running:
-   - `pyspark_flights_sql` and `flights_expressions` look for `./data/2012-summary.csv`, but the file is in the main folder.
-   - The two housing notebooks need a `Housing.csv` file, which isn't included here. Update the file path to your own copy.
+3. For the two housing notebooks, download `Housing.csv` from the [Housing Prices Dataset on Kaggle](https://www.kaggle.com/datasets/yasserh/housing-prices-dataset) and save it in the main folder. It isn't included here.
+4. Start Jupyter from the main folder, so the notebooks can find their data files.
 
 The stock notebooks download live data, so results will change over time.
 
