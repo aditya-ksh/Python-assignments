@@ -10,7 +10,7 @@ This is a learning repository. It mixes my own practice with class exercises and
 |---|---|
 | [stock_price_change_prediction](stock_price_change_prediction.ipynb) | Predicts whether BlackBerry (BB) shares close up or down, using the previous day's prices and volume with a Random Forest classifier. Tests on the most recent 100 trading days and measures precision. |
 | [MLlib_pyspark_housing](MLlib_pyspark_housing.ipynb) | Predicts house prices with linear regression in Spark MLlib, including encoding categorical features and evaluating with R², MAE and MSE. |
-| [pyspark_flights_sql](pyspark_flights_sql.ipynb) | Answers the same questions about 2012 flight data in Spark SQL and the DataFrame API, then compares the execution plans. Class notebook by Umair ul Hassan. |
+| [MLlib_Pyspark](MLlib_Pyspark.ipynb) | Predicts house prices from floor area alone with linear regression in Spark MLlib, plots predictions against actual prices and checks the fit with R². |
 
 ## All notebooks
 
